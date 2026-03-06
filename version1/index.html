@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>SchemeSense AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-8">
+    <div class="max-w-md mx-auto bg-white p-6 rounded shadow">
+        <h1 class="text-2xl font-bold text-blue-600 mb-4">SchemeSense AI</h1>
+        <p class="text-gray-600 mb-4">Find government schemes for you.</p>
+        <input type="text" id="income" placeholder="Annual Income" class="w-full border p-2 mb-4">
+        <button onclick="findSchemes()" class="bg-blue-500 text-white p-2 rounded w-full">Find Schemes</button>
+        <div id="result" class="mt-4 text-green-600"></div>
+    </div>
+    <script>
+        // basic js function to simulate finding schemes
+        function findSchemes() {
+            let inc = document.getElementById('income').value;
+            document.getElementById('result').innerText = inc ? "Found 3 matching schemes!" : "Enter income!";
+        }
+    </script>
+</body>
+</html>
